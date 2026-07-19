@@ -1,2 +1,3 @@
 # frogbot-demo-orders
-Frogbot demo service
+
+Sample service used to demo JFrog Frogbot.
