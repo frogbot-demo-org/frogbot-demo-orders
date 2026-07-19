@@ -4,6 +4,7 @@
   "private": false,
   "main": "index.js",
   "dependencies": {
-    "mpath": "0.7.0"
+    "mpath": "0.7.0",
+    "minimatch": "3.0.2"
   }
 }
